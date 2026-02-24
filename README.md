@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2F81F7&width=800&lines=Estudiante+de+Ing.+de+Ciberseguridad+(UNI);Apasionado+por+Blue+Team+y+Pentesting;Resolviendo+CTFs+y+creando+herramientas)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2F81F7&width=800&lines=Estudiante+de+Ing.+de+Ciberseguridad;Apasionado+por+Blue+Team+y+Networking)](https://git.io/typing-svg)
 
 Esta cuenta de GitHub está dedicada a mostrar las investigaciones y proyectos que realizo.
 
